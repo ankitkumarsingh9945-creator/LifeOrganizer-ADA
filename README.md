@@ -86,3 +86,5 @@ The app applies `database/upgrade_all.sql` at startup and stores sign-in session
 **GitHub Repository:** https://github.com/ankitkumarsingh9945-creator/LifeOrganizer-ADA
 
 LifeOrganizer is deployed and accessible online.
+
+with login id ankitkumarexp68@gmail.com pass-123456789012
